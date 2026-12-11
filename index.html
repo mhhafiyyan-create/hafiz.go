@@ -328,31 +328,10 @@
        ========================================================================= -->
   <header class="sticky top-0 z-30 bg-white/85 backdrop-blur-md border-b-2 border-sage-200/80 shadow-sm">
     <div class="max-w-6xl mx-auto px-2.5 sm:px-5 py-2 sm:py-3 flex items-center justify-between gap-1.5 sm:gap-2">
-      <!-- Logo Soft 3D & Tagline -->
-      <button onclick="navigateTo('home')" class="flex items-center gap-2 sm:gap-2.5 text-left group focus:outline-none min-w-0">
-        <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-b from-amber-300 via-amber-400 to-energetic-gold flex items-center justify-center shadow-3d-energetic border-2 border-white group-hover:scale-105 transition shrink-0">
-          <svg class="w-5 h-5 sm:w-6 sm:h-6 text-white drop-shadow-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M12 6.5l1.1 2.2 2.4.35-1.75 1.7.42 2.4L12 12l-2.17 1.15.42-2.4-1.75-1.7 2.4-.35L12 6.5z" fill="#FFFFFF" stroke="none"/>
-          </svg>
-        </div>
-        <div class="min-w-0">
-          <div class="flex items-center gap-1.5 sm:gap-2.5">
-            <span class="hafiz-logo-3d text-xl min-[380px]:text-2xl sm:text-[28px]">
-              <span class="logo-outline" aria-hidden="true">Hafiz.Go</span>
-              <span class="logo-fill"><span class="text-[#14532D]">Hafiz</span><span class="text-[#FF6B00]">.Go</span></span>
-            </span>
-            <span class="hidden min-[380px]:inline-block text-[10px] sm:text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-pastel-mint text-sage-800 border border-sage-200 shrink-0">30 JUZ</span>
-          </div>
-          <p class="hidden min-[360px]:block text-[9px] sm:text-[11px] font-bold tracking-wider text-sage-600 leading-none mt-0.5 truncate">PLAY • LEARN • MUROJAAH</p>
-        </div>
-      </button>
-
-      <!-- Badge Bintang, Pemilih Qari & Toggle SFX -->
-      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+      <!-- Badge Bintang, Pemilih Qari, Toggle SFX & Tombol Full Screen -->
+      <div class="flex items-center gap-1 sm:gap-2 shrink-0">
         <select id="header-qari-select" onchange="changeQari(this.value)" title="Pilih Qari Bacaan"
-          class="max-w-[96px] min-[390px]:max-w-[130px] sm:max-w-[190px] min-h-[38px] bg-sage-50 border-2 border-sage-200 rounded-full px-2 sm:px-3 py-1 text-[11px] sm:text-xs font-extrabold text-sage-800 focus:outline-none focus:border-sage-400 truncate">
+          class="max-w-[82px] min-[390px]:max-w-[120px] sm:max-w-[180px] min-h-[38px] bg-sage-50 border-2 border-sage-200 rounded-full px-2 sm:px-3 py-1 text-[11px] sm:text-xs font-extrabold text-sage-800 focus:outline-none focus:border-sage-400 truncate">
           <option value="minshawi_kids">🎙️ Qari Anak (Al-Minshawi)</option>
           <option value="alafasy">🎙️ Mishary Alafasy</option>
           <option value="husary_muallim">🎙️ Al-Husary Muallim</option>
@@ -361,13 +340,13 @@
         </select>
 
         <button onclick="navigateTo('challenges')" title="Lihat Bintang & Penghargaan"
-          class="game-btn min-h-[38px] flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3 py-1 rounded-full bg-gradient-to-b from-amber-300 to-amber-400 border-2 border-white text-sage-950 font-extrabold text-xs sm:text-sm shadow-3d-energetic">
+          class="game-btn min-h-[38px] flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1 rounded-full bg-gradient-to-b from-amber-300 to-amber-400 border-2 border-white text-sage-950 font-extrabold text-xs sm:text-sm shadow-3d-energetic">
           <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white fill-current drop-shadow-sm" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           <span id="header-stars">0</span>
         </button>
 
         <button id="btn-sfx-toggle" onclick="toggleSfx()" title="Aktifkan/Matikan Efek Suara"
-          class="game-btn w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-sage-50 border-2 border-sage-200 flex items-center justify-center text-sage-700 hover:bg-sage-100 transition shadow-sm">
+          class="game-btn w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-sage-50 border-2 border-sage-200 flex items-center justify-center text-sage-700 hover:bg-sage-100 transition shadow-sm shrink-0">
           <span id="sfx-icon-on">
             <svg class="w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
@@ -382,6 +361,27 @@
               <line x1="17" y1="9" x2="23" y2="15"></line>
             </svg>
           </span>
+        </button>
+
+        <button id="btn-fullscreen-toggle" type="button" onclick="toggleFullScreen()" title="Tampilkan Layar Penuh (Full Screen)"
+          class="game-btn h-9 w-9 sm:w-auto sm:h-10 sm:px-3 rounded-full bg-sage-50 border-2 border-sage-200 flex items-center justify-center gap-1.5 text-sage-700 hover:bg-sage-100 transition shadow-sm shrink-0">
+          <span id="fs-icon-enter">
+            <svg class="w-4 h-4 sm:w-4 sm:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 3H5a2 2 0 0 0-2 2v3"></path>
+              <path d="M21 8V5a2 2 0 0 0-2-2h-3"></path>
+              <path d="M3 16v3a2 2 0 0 0 2 2h3"></path>
+              <path d="M16 21h3a2 2 0 0 0 2-2v-3"></path>
+            </svg>
+          </span>
+          <span id="fs-icon-exit" class="hidden">
+            <svg class="w-4 h-4 sm:w-4 sm:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 3v3a2 2 0 0 1-2 2H3"></path>
+              <path d="M21 8h-3a2 2 0 0 1-2-2V3"></path>
+              <path d="M3 16h3a2 2 0 0 1 2 2v3"></path>
+              <path d="M16 21v-3a2 2 0 0 1 2-2h3"></path>
+            </svg>
+          </span>
+          <span id="fs-btn-label" class="hidden sm:inline text-xs font-extrabold">Full Screen</span>
         </button>
       </div>
     </div>
@@ -566,15 +566,10 @@
                   </g>
                 </svg>
               </div>
-
-              <!-- Label Panggung Soft 3D Pastel -->
-              <div class="mt-2 px-3.5 py-1 rounded-full bg-white/95 border border-sage-200 text-sage-800 text-[11px] sm:text-xs font-extrabold text-center shadow-sm">
-                ✨ Hafiz & Hafizah Cilik Siap Mengaji!
-              </div>
             </div>
 
-            <!-- Tombol Upload & Hapus Foto Profil -->
-            <div class="mt-3 flex items-center justify-center gap-2">
+            <!-- Tombol Upload, Hapus Foto Profil & Layar Penuh -->
+            <div class="mt-3 flex flex-wrap items-center justify-center gap-2">
               <button
                 type="button"
                 onclick="triggerAvatarUpload()"
@@ -582,6 +577,14 @@
               >
                 <span>📷</span>
                 <span>Upload Foto Kamu</span>
+              </button>
+              <button
+                type="button"
+                onclick="toggleFullScreen()"
+                class="game-btn px-3.5 py-2 rounded-full bg-pastel-mint/85 hover:bg-pastel-mint border-2 border-white text-sage-900 text-xs font-extrabold shadow-3d-chunk flex items-center gap-1.5"
+              >
+                <span>⛶</span>
+                <span id="home-fs-btn-label">Full Screen</span>
               </button>
               <button
                 id="btn-remove-avatar"
@@ -2566,256 +2569,83 @@
     }
 
     /* =========================================================================
-       5. TOKENISASI ARAB UTSMANI, PEMECAHAN POTONGAN & SOAL LENGKAPI AYAT
+       MODE LAYAR PENUH (FULL SCREEN API)
        ========================================================================= */
-    const STANDALONE_WAQF_MARKS = new Set(["ۖ", "ۗ", "ۘ", "ۙ", "ۚ", "ۛ", "ۜ", "۩", "۞"]);
-
-    function tokenizeArabicWords(text) {
-      const rawTokens = (text || "").trim().split(/\s+/).filter(Boolean);
-      const merged = [];
-      for (const tok of rawTokens) {
-        if (STANDALONE_WAQF_MARKS.has(tok) && merged.length > 0) {
-          merged[merged.length - 1] += " " + tok;
-        } else {
-          merged.push(tok);
-        }
-      }
-      return merged;
-    }
-
-    function splitVerseIntoChunks(verseText, difficulty = "normal") {
-      const words = tokenizeArabicWords(verseText);
-      if (words.length <= 1) return words;
-
-      if (difficulty === "hard") {
-        return words;
-      }
-
-      const groupSize = difficulty === "easy"
-        ? (words.length <= 6 ? 2 : 3)
-        : (words.length <= 5 ? 1 : 2);
-
-      const chunks = [];
-      for (let i = 0; i < words.length; i += groupSize) {
-        const slice = words.slice(i, i + groupSize);
-        if (slice.length === 1 && chunks.length > 0 && difficulty === "easy") {
-          chunks[chunks.length - 1] += " " + slice[0];
-        } else {
-          chunks.push(slice.join(" "));
-        }
-      }
-      return chunks;
-    }
-
-    function shuffleChunksSmart(chunks) {
-      const indexed = chunks.map((text, idx) => ({ id: idx, text }));
-      if (indexed.length <= 1) return indexed;
-
-      for (let attempt = 0; attempt < 6; attempt++) {
-        for (let i = indexed.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
-        }
-        const isSameOrder = indexed.every((item, idx) => item.text === chunks[idx]);
-        if (!isSameOrder) break;
-      }
-      return indexed;
-    }
-
-    const FALLBACK_QURAN_DISTRACTORS = [
-      "ٱلْعَـٰلَمِينَ",
-      "ٱلرَّحِيمِ",
-      "ٱلْمُسْتَقِيمَ",
-      "يَعْلَمُونَ",
-      "تَعْلَمُونَ",
-      "خَـٰلِدُونَ",
-      "مُبِينٍ",
-      "عَظِيمٍ",
-      "كَرِيمٌ",
-      "حَكِيمٌ",
-      "ٱلْمُتَّقِينَ",
-      "ٱلْمُؤْمِنِينَ"
-    ];
-
-    function generateFillInTheBlankPuzzle(verseText, versesInSurah, currentAyahNum, difficulty = "normal") {
-      const words = tokenizeArabicWords(verseText);
-
-      if (words.length <= 1) {
-        const targetWord = words[0] || verseText.trim();
-        const distractors = collectQuranDistractors(versesInSurah, currentAyahNum, new Set([targetWord]), 3, 1);
-        const options = shuffleChunksSmart([targetWord, ...distractors]);
-        return {
-          tokens: [{ type: "blank", blankIndex: 0, expectedText: targetWord, filledText: null }],
-          blanks: [{ blankIndex: 0, expectedText: targetWord, filledText: null }],
-          options
-        };
-      }
-
-      const chunks = difficulty === "hard"
-        ? words
-        : splitVerseIntoChunks(verseText, difficulty === "easy" ? "normal" : "easy");
-
-      let blankCount = 1;
-      if (chunks.length >= 6 && difficulty !== "easy") {
-        blankCount = 2;
-      } else if (chunks.length >= 4 && difficulty === "hard") {
-        blankCount = 2;
-      }
-      blankCount = Math.min(blankCount, Math.max(1, chunks.length - 1));
-
-      const candidateIndices = chunks.map((_, idx) => idx);
-      for (let i = candidateIndices.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [candidateIndices[i], candidateIndices[j]] = [candidateIndices[j], candidateIndices[i]];
-      }
-      const chosenIndices = candidateIndices.slice(0, blankCount).sort((a, b) => a - b);
-      const chosenSet = new Set(chosenIndices);
-
-      const blanks = [];
-      const expectedTextsSet = new Set();
-      let bCounter = 0;
-
-      const tokens = chunks.map((chunkText, idx) => {
-        if (chosenSet.has(idx)) {
-          const blankObj = {
-            blankIndex: bCounter++,
-            expectedText: chunkText,
-            filledText: null
-          };
-          blanks.push(blankObj);
-          expectedTextsSet.add(chunkText);
-          return { type: "blank", ...blankObj };
-        }
-        return { type: "text", text: chunkText };
-      });
-
-      const avgWordsPerBlank = Math.max(
-        1,
-        Math.round(blanks.reduce((s, b) => s + b.expectedText.split(/\s+/).length, 0) / blanks.length)
+    function isFullscreenActive() {
+      return Boolean(
+        document.fullscreenElement ||
+        document.webkitFullscreenElement ||
+        document.mozFullScreenElement ||
+        document.msFullscreenElement
       );
-      const distractors = collectQuranDistractors(
-        versesInSurah,
-        currentAyahNum,
-        expectedTextsSet,
-        3,
-        avgWordsPerBlank
-      );
-
-      const rawOptions = [...blanks.map(b => b.expectedText), ...distractors];
-      const options = shuffleChunksSmart(rawOptions);
-
-      return {
-        tokens,
-        blanks,
-        options
-      };
     }
 
-    function collectQuranDistractors(versesInSurah, currentAyahNum, excludedTextsSet, neededCount, targetWordLen) {
-      const pool = [];
-      const seen = new Set(excludedTextsSet);
+    function updateFullscreenUI() {
+      const active = isFullscreenActive();
+      const iconEnter = document.getElementById("fs-icon-enter");
+      const iconExit = document.getElementById("fs-icon-exit");
+      const labelEl = document.getElementById("fs-btn-label");
+      const homeLabelEl = document.getElementById("home-fs-btn-label");
+      const btn = document.getElementById("btn-fullscreen-toggle");
 
-      if (Array.isArray(versesInSurah)) {
-        const otherVerses = versesInSurah.filter(v => v.numberInSurah !== currentAyahNum && v.text);
-        for (let i = otherVerses.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          [otherVerses[i], otherVerses[j]] = [otherVerses[j], otherVerses[i]];
-        }
-
-        for (const v of otherVerses) {
-          const vWords = tokenizeArabicWords(v.text);
-          if (vWords.length === 0) continue;
-          const sliceLen = Math.min(targetWordLen, vWords.length);
-          const startIdx = Math.floor(Math.random() * (vWords.length - sliceLen + 1));
-          const candidate = vWords.slice(startIdx, startIdx + sliceLen).join(" ");
-          if (candidate && !seen.has(candidate)) {
-            seen.add(candidate);
-            pool.push(candidate);
-            if (pool.length >= neededCount) return pool;
-          }
+      if (iconEnter && iconExit) {
+        if (active) {
+          iconEnter.classList.add("hidden");
+          iconExit.classList.remove("hidden");
+        } else {
+          iconEnter.classList.remove("hidden");
+          iconExit.classList.add("hidden");
         }
       }
 
-      const fallbackShuffled = [...FALLBACK_QURAN_DISTRACTORS].sort(() => Math.random() - 0.5);
-      for (const word of fallbackShuffled) {
-        if (!seen.has(word)) {
-          seen.add(word);
-          pool.push(word);
-          if (pool.length >= neededCount) break;
+      if (labelEl) {
+        labelEl.textContent = active ? "Keluar Full" : "Full Screen";
+      }
+      if (homeLabelEl) {
+        homeLabelEl.textContent = active ? "Keluar Full Screen" : "Full Screen";
+      }
+      if (btn) {
+        btn.title = active ? "Keluar dari Mode Layar Penuh" : "Tampilkan Layar Penuh (Full Screen)";
+        if (active) {
+          btn.classList.add("bg-pastel-mint", "border-sage-400", "text-sage-950");
+          btn.classList.remove("bg-sage-50", "border-sage-200", "text-sage-700");
+        } else {
+          btn.classList.remove("bg-pastel-mint", "border-sage-400", "text-sage-950");
+          btn.classList.add("bg-sage-50", "border-sage-200", "text-sage-700");
         }
       }
-
-      return pool.slice(0, neededCount);
     }
 
-    function formatSeconds(sec) {
-      const m = String(Math.floor(sec / 60)).padStart(2, "0");
-      const s = String(sec % 60).padStart(2, "0");
-      return `${m}:${s}`;
-    }
+    async function toggleFullScreen() {
+      playSfx("tap");
+      const docEl = document.documentElement;
 
-    /* =========================================================================
-       6. NAVIGASI HALAMAN, MODAL & NOTIFIKASI TOAST
-       ========================================================================= */
-    let currentView = "home";
-    let selectedJuzNumber = 30;
-    let currentJuzFilter = "all";
-
-    const ALL_VIEW_IDS = [
-      "view-home",
-      "view-juz-list",
-      "view-surahs",
-      "view-game",
-      "view-complete",
-      "view-murojaah",
-      "view-challenges",
-      "view-dashboard"
-    ];
-
-    function navigateTo(viewName) {
-      if (currentView === "game" && viewName !== "game") {
-        stopGameTimer();
-        stopQuranAudio();
-      }
-      if (currentView === "murojaah" && viewName !== "murojaah") {
-        stopQuranAudio();
-      }
-
-      const successModal = document.getElementById("ayah-success-panel");
-      if (successModal) {
-        successModal.classList.add("hidden");
-      }
-
-      currentView = viewName;
-
-      ALL_VIEW_IDS.forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) {
-          if (id === `view-${viewName}`) {
-            el.classList.remove("hidden");
+      try {
+        if (!isFullscreenActive()) {
+          if (docEl.requestFullscreen) {
+            await docEl.requestFullscreen();
+          } else if (docEl.webkitRequestFullscreen) {
+            docEl.webkitRequestFullscreen();
+          } else if (docEl.msRequestFullscreen) {
+            docEl.msRequestFullscreen();
           } else {
-            el.classList.add("hidden");
+            showToast("Browser ini tidak mendukung tombol Full Screen otomatis. Gunakan 'Tambah ke Layar Utama' untuk tampilan penuh.", "info");
+            return;
+          }
+          showToast("Mode Full Screen aktif!", "success");
+        } else {
+          if (document.exitFullscreen) {
+            await document.exitFullscreen();
+          } else if (document.webkitExitFullscreen) {
+            document.webkitExitFullscreen();
+          } else if (document.msExitFullscreen) {
+            document.msExitFullscreen();
           }
         }
-      });
-
-      window.scrollTo({ top: 0, behavior: "smooth" });
-      updateHeaderStars();
-      updateMobileNavActive(viewName);
-
-      if (viewName === "home") {
-        renderHome();
-      } else if (viewName === "juz-list") {
-        renderJuzGrid();
-        updateOfflineBadgeUI();
-      } else if (viewName === "surahs") {
-        renderSurahsView();
-      } else if (viewName === "murojaah") {
-        initMurojaahSelectors();
-      } else if (viewName === "challenges") {
-        renderChallengesView();
-      } else if (viewName === "dashboard") {
-        renderDashboardView();
+      } catch (err) {
+        showToast("Mode layar penuh dibatasi oleh browser/perangkat saat ini.", "info");
+      } finally {
+        setTimeout(updateFullscreenUI, 100);
       }
     }
 
@@ -2863,7 +2693,230 @@
       }, 3000);
     }
 
-    /* ==================== MODAL PILIH MODE GAME, PANDUAN & RESET ==================== */
+    /* =========================================================================
+       5. NAVIGASI HALAMAN & UTILITAS PEMOTONGAN AYAT AL-QUR'AN
+       ========================================================================= */
+    let currentView = "home";
+    let selectedJuzNumber = 30;
+    let currentJuzFilter = "all";
+
+    function navigateTo(viewName) {
+      currentView = viewName;
+
+      document.querySelectorAll("#app-main > section").forEach((sec) => {
+        sec.classList.add("hidden");
+      });
+
+      const target = document.getElementById(`view-${viewName}`);
+      if (target) {
+        target.classList.remove("hidden");
+        target.classList.remove("view-enter");
+        void target.offsetWidth;
+        target.classList.add("view-enter");
+      }
+
+      updateHeaderStars();
+      updateMobileNavActive(viewName);
+
+      if (viewName === "home") {
+        renderHome();
+      } else if (viewName === "juz-list") {
+        renderJuzGrid();
+        updateOfflineBadgeUI();
+      } else if (viewName === "surahs") {
+        renderSurahsView();
+      } else if (viewName === "murojaah") {
+        initMurojaahSelectors();
+      } else if (viewName === "challenges") {
+        renderChallengesView();
+      } else if (viewName === "dashboard") {
+        renderDashboardView();
+      }
+
+      try {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } catch (e) {
+        window.scrollTo(0, 0);
+      }
+    }
+
+    function formatSeconds(totalSeconds) {
+      const sec = Math.max(0, Math.floor(Number(totalSeconds) || 0));
+      const hrs = Math.floor(sec / 3600);
+      const mins = Math.floor((sec % 3600) / 60);
+      const remSecs = sec % 60;
+      const mm = String(mins).padStart(2, "0");
+      const ss = String(remSecs).padStart(2, "0");
+      if (hrs > 0) {
+        return `${String(hrs).padStart(2, "0")}:${mm}:${ss}`;
+      }
+      return `${mm}:${ss}`;
+    }
+
+    function tokenizeArabicWords(verseText) {
+      const rawTokens = (verseText || "").trim().split(/\s+/).filter(Boolean);
+      const words = [];
+      for (const tok of rawTokens) {
+        // Gabungkan tanda waqaf Utsmani yang berdiri sendiri ke kata sebelumnya
+        if (/^[\u06D6-\u06ED\u06DE\u06E9]+$/.test(tok) && words.length > 0) {
+          words[words.length - 1] += " " + tok;
+        } else {
+          words.push(tok);
+        }
+      }
+      return words;
+    }
+
+    function splitVerseIntoChunks(verseText, difficulty = "normal") {
+      const words = tokenizeArabicWords(verseText);
+      if (words.length <= 2) return words;
+
+      let targetChunks = 4;
+      if (difficulty === "easy") {
+        targetChunks = Math.min(4, Math.max(2, Math.ceil(words.length / 2)));
+      } else if (difficulty === "hard") {
+        targetChunks = Math.min(10, words.length);
+      } else {
+        targetChunks = Math.min(6, Math.max(3, Math.ceil(words.length / 1.5)));
+      }
+
+      if (targetChunks >= words.length) {
+        return words;
+      }
+
+      const chunks = [];
+      const baseSize = Math.floor(words.length / targetChunks);
+      let remainder = words.length % targetChunks;
+      let cursor = 0;
+
+      for (let i = 0; i < targetChunks; i++) {
+        const size = baseSize + (remainder > 0 ? 1 : 0);
+        if (remainder > 0) remainder--;
+        chunks.push(words.slice(cursor, cursor + size).join(" "));
+        cursor += size;
+      }
+
+      return chunks;
+    }
+
+    function shuffleChunksSmart(chunks) {
+      const items = chunks.map((text, idx) => ({ id: idx + 1, text }));
+      if (items.length <= 1) return items;
+
+      const shuffled = [...items];
+      for (let attempt = 0; attempt < 6; attempt++) {
+        for (let i = shuffled.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+        }
+        const isSameOrder = shuffled.every((item, idx) => item.text === chunks[idx]);
+        if (!isSameOrder) break;
+      }
+      return shuffled;
+    }
+
+    function generateFillInTheBlankPuzzle(verseText, allVerses, currentAyahNum, difficulty = "normal") {
+      const words = tokenizeArabicWords(verseText);
+      if (words.length === 0) {
+        return { tokens: [], blanks: [], options: [] };
+      }
+
+      let desiredBlanks = 1;
+      if (words.length >= 3) {
+        if (difficulty === "easy") {
+          desiredBlanks = 1;
+        } else if (difficulty === "hard") {
+          desiredBlanks = words.length >= 7 ? 3 : 2;
+        } else {
+          desiredBlanks = words.length >= 5 ? 2 : 1;
+        }
+      }
+
+      const candidateIndices = words.length >= 3
+        ? words.map((_, idx) => idx).slice(1)
+        : words.map((_, idx) => idx);
+
+      const chosenIndices = new Set();
+      if (desiredBlanks === 1) {
+        const pick = candidateIndices[Math.floor(Math.random() * candidateIndices.length)];
+        chosenIndices.add(pick);
+      } else {
+        const step = candidateIndices.length / desiredBlanks;
+        for (let b = 0; b < desiredBlanks; b++) {
+          const start = Math.floor(b * step);
+          const end = Math.max(start + 1, Math.floor((b + 1) * step));
+          const pick = candidateIndices[start + Math.floor(Math.random() * (end - start))];
+          if (pick !== undefined) chosenIndices.add(pick);
+        }
+      }
+
+      const sortedBlankIndices = [...chosenIndices].sort((a, b) => a - b);
+      const tokens = [];
+      const blanks = [];
+
+      words.forEach((word, wIdx) => {
+        const blankPos = sortedBlankIndices.indexOf(wIdx);
+        if (blankPos !== -1) {
+          tokens.push({ type: "blank", blankIndex: blankPos });
+          blanks.push({
+            blankIndex: blankPos,
+            expectedText: word,
+            filledText: null
+          });
+        } else {
+          tokens.push({ type: "text", text: word });
+        }
+      });
+
+      const expectedSet = new Set(blanks.map((b) => b.expectedText));
+      const distractorPool = [];
+
+      if (Array.isArray(allVerses)) {
+        for (const v of allVerses) {
+          if (v.numberInSurah === currentAyahNum) continue;
+          const vWords = tokenizeArabicWords(v.text);
+          for (const w of vWords) {
+            if (!expectedSet.has(w) && !distractorPool.includes(w)) {
+              distractorPool.push(w);
+            }
+          }
+          if (distractorPool.length >= 24) break;
+        }
+      }
+
+      const fallbackWords = ["ٱللَّهِ", "رَبِّ", "ٱلْعَٰلَمِينَ", "ٱلرَّحْمَٰنِ", "ٱلْحَقِّ", "مُبِينٍ", "عَلِيمٌ", "حَكِيمٌ"];
+      for (const fw of fallbackWords) {
+        if (!expectedSet.has(fw) && !distractorPool.includes(fw)) {
+          distractorPool.push(fw);
+        }
+      }
+
+      for (let i = distractorPool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [distractorPool[i], distractorPool[j]] = [distractorPool[j], distractorPool[i]];
+      }
+
+      const rawOptions = [
+        ...blanks.map((b) => b.expectedText),
+        ...distractorPool.slice(0, 3)
+      ];
+
+      for (let i = rawOptions.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [rawOptions[i], rawOptions[j]] = [rawOptions[j], rawOptions[i]];
+      }
+
+      const options = rawOptions.map((text, idx) => ({
+        id: idx + 1,
+        text
+      }));
+
+      return { tokens, blanks, options };
+    }
+
+    /* =========================================================================
+       6. MODAL PILIH MODE GAME, PANDUAN & RESET
+       ========================================================================= */
     function openGameModeModal() {
       const modal = document.getElementById("modal-game-mode");
       if (!modal) return;
@@ -4692,6 +4745,10 @@
         if (mSel) mSel.value = qariId;
 
         updateSfxIcon();
+        updateFullscreenUI();
+        ["fullscreenchange", "webkitfullscreenchange", "mozfullscreenchange", "MSFullscreenChange"].forEach((evt) => {
+          document.addEventListener(evt, updateFullscreenUI);
+        });
         initPlayerAvatar();
         navigateTo("home");
       } catch (err) {
